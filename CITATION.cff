@@ -24,6 +24,7 @@ authors:
   - given-names: Sebastian
     family-names: Böcker
 license: AGPL-3.0-only
+repository-code: "https://github.com/boecker-lab/spica"
 keywords:
   - mass spectrometry
   - tandem mass spectrometry
@@ -32,6 +33,5 @@ keywords:
   - deconvolution
   - clustering
 # To add when known:
-# repository-code: "https://github.com/<account>/spica"
 # For each author (optional): orcid: "https://orcid.org/0000-0000-0000-0000" and affiliation: "..."
 # After publication: preferred-citation with type: article, journal, year and doi
