@@ -1,0 +1,165 @@
+Output references used in mixtures:
+194A_35
+194A_65
+194B_35
+194B_65
+194F_35
+194F_65
+194H_35
+194H_65
+280A_35
+280D_35
+280E_35
+302B_35
+302B_65
+302D_35
+302E_35
+302E_65
+302G_35
+302G_65
+302H_35
+318A_35
+318B_35
+318B_65
+318C_65
+318D_35
+318F_35
+342A_35
+342B_35
+342F_35
+Output reconstructed spectra:
+Mixture 318AB_1_35:
+Recalibrated theo. m/z: 319.038992133652 old m/z: 319.108642578125 -> new m/z: 319.0391540527344
+Mixture 318AB_1_35:
+Mixture 318AB_2_35:
+Recalibrated theo. m/z: 319.03899747678616 old m/z: 319.1297302246094 -> new m/z: 319.03924560546875
+Mixture 318AB_2_35:
+Mixture 318AB_3_35:
+Recalibrated theo. m/z: 319.0392192672783 old m/z: 319.12969970703125 -> new m/z: 319.039794921875
+Mixture 318AB_3_35:
+Mixture 318AB_4_35:
+Mixture 318AB_4_35:
+Mixture 318AB_5_35:
+Recalibrated theo. m/z: 319.03984108981444 old m/z: 319.0567626953125 -> new m/z: 319.0395202636719
+Mixture 318AB_5_35:
+Mixture 318AD_1_35:
+Recalibrated theo. m/z: 319.03891893498934 old m/z: 319.0932312011719 -> new m/z: 319.03887939453125
+Mixture 318AD_1_35:
+Mixture 318AD_2_35:
+Recalibrated theo. m/z: 319.03882957548564 old m/z: 319.0928649902344 -> new m/z: 319.0387268066406
+Mixture 318AD_2_35:
+Mixture 318AD_3_35:
+Recalibrated theo. m/z: 319.0389329823156 old m/z: 319.09271240234375 -> new m/z: 319.0390930175781
+Mixture 318AD_3_35:
+Mixture 318AD_4_35:
+Mixture 318AD_4_35:
+Mixture 318AD_5_35:
+Recalibrated theo. m/z: 319.0390107555736 old m/z: 319.0931701660156 -> new m/z: 319.0390625
+Mixture 318AD_5_35:
+Mixture 318AF_1_35:
+Mixture 318AF_1_35:
+Mixture 318AF_2_35:
+Recalibrated theo. m/z: 319.0394020504753 old m/z: 319.09417724609375 -> new m/z: 319.0396423339844
+Mixture 318AF_2_35:
+Recalibrated theo. m/z: 319.1299316138344 old m/z: 319.16656494140625 -> new m/z: 319.1302490234375
+Mixture 318AF_3_35:
+Recalibrated theo. m/z: 319.0393916805932 old m/z: 319.0940246582031 -> new m/z: 319.0395812988281
+Mixture 318AF_3_35:
+Mixture 318AF_4_35:
+Recalibrated theo. m/z: 319.039407344359 old m/z: 319.0940856933594 -> new m/z: 319.0396728515625
+Mixture 318AF_4_35:
+Mixture 318AF_5_35:
+Mixture 318AF_5_35:
+Mixture 318BC_1_65:
+Mixture 318BC_1_65:
+Mixture 318BC_2_65:
+Mixture 318BC_2_65:
+Mixture 318BC_3_65:
+Mixture 318BC_3_65:
+Mixture 318BC_4_65:
+Mixture 318BC_4_65:
+Mixture 318BC_5_65:
+Mixture 318BC_5_65:
+Mixture 342AB_1_35:
+Mixture 342AB_1_35:
+Mixture 342AB_2_35:
+Mixture 342AB_2_35:
+Mixture 342AB_3_35:
+Mixture 342AB_3_35:
+Mixture 342AB_4_35:
+Mixture 342AB_4_35:
+Mixture 342AB_5_35:
+Recalibrated theo. m/z: 343.07470965529546 old m/z: 343.0724182128906 -> new m/z: 343.0738525390625
+Mixture 342AB_5_35:
+Mixture 342AF_1_35:
+Mixture 342AF_1_35:
+Mixture 342AF_2_35:
+Mixture 342AF_2_35:
+Mixture 342AF_3_35:
+Mixture 342AF_3_35:
+Mixture 342AF_4_35:
+Mixture 342AF_4_35:
+Mixture 342AF_5_35:
+Mixture 342AF_5_35:
+Mixture 342AF_6_35:
+Recalibrated theo. m/z: 343.07510771693126 old m/z: 207.07237243652344 -> new m/z: 343.0751953125
+Mixture 342AF_6_35:
+Mixture 342BF_1_35:
+Mixture 342BF_1_35:
+Mixture 342BF_2_35:
+Mixture 342BF_2_35:
+Mixture 342BF_3_35:
+Mixture 342BF_3_35:
+Mixture 342BF_4_35:
+Mixture 342BF_4_35:
+Mixture 280AD_1_35:
+Mixture 280AD_1_35:
+Mixture 280AE_1_35:
+Mixture 280AE_1_35:
+Mixture 280DE_1_35:
+Mixture 280DE_1_35:
+Mixture 194AB_1_35:
+Mixture 194AB_1_35:
+Mixture 194AB_1_65:
+Mixture 194AB_1_65:
+Mixture 194AF_1_35:
+Mixture 194AF_1_35:
+Mixture 194AF_1_65:
+Mixture 194AF_1_65:
+Mixture 194AH_1_35:
+Mixture 194AH_1_35:
+Mixture 194AH_1_65:
+Mixture 194AH_1_65:
+Mixture 194BF_1_65:
+Mixture 194BF_1_65:
+Mixture 194BH_1_65:
+Mixture 194BH_1_65:
+Mixture 194FH_1_65:
+Mixture 194FH_1_65:
+Mixture 302BD_1_35:
+Mixture 302BD_1_35:
+Mixture 302BD_2_35:
+Mixture 302BD_2_35:
+Mixture 302BD_3_35:
+Mixture 302BD_3_35:
+Mixture 302BG_1_65:
+Mixture 302BG_1_65:
+Mixture 302DE_1_35:
+Mixture 302DE_1_35:
+Mixture 302DH_1_35:
+Mixture 302DH_1_35:
+Mixture 302DH_2_35:
+Mixture 302DH_2_35:
+Mixture 302DH_3_35:
+Recalibrated theo. m/z: 303.08677154928745 old m/z: 303.1346435546875 -> new m/z: 303.08709716796875
+Unsucessful reconstruction (both references matched the same cluster): 302DH_3_35 -> 302H
+Mixture 302EG_1_35:
+Mixture 302EG_1_35:
+Mixture 302EG_1_65:
+Mixture 302EG_1_65:
+Mixture 302EH_1_35:
+Mixture 302EH_1_35:
+Mixture 302EH_2_35:
+Mixture 302EH_2_35:
+Mixture 302GH_1_35:
+Mixture 302GH_1_35:

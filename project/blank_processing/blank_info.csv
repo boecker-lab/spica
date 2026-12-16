@@ -1,0 +1,8 @@
+mass	shifting window 	reference	original blank file	MS level	NCE	noise level	#(averaged spectra)	averaged_blank_nce35	averaged_blank_nce65
+194	Yes	Yes	194_blank1.mzML	2	35, 65	0.003	29	blank_194_35.csv	blank_194_65.csv
+280	Yes	Yes	280_blank1.mzML	2	35, 65	0.003	29	blank_280_35.csv	blank_280_65.csv
+318	Yes, except 318AB_4 at NCE 35	Yes	318_blank_ms2_3Dawinwidth.mzML	2	35, 65	0.003	29	blank_318_35.csv	blank_318_65.csv
+318	318AB_4 at NCE 35	No	blank_318.mzML	2	35	0.003	29	blank_318AB_35_re.csv	
+342	Yes	Yes	blank_342_3Dawin_15-35-65-120NCE_noshift.mzML	2	35, 65	0.003	9	blank_342_35.csv	blank_342_65.csv
+302	Yes, except 302DH	Yes	blank302_1.mzML	2	35, 65	0.003	29	blank_302_35.csv	blank_302_65.csv
+302	302DH	No	302DH/302_blank1.mzML	2	35, 65	0.003	29	blank_302DH_35.csv	blank_302DH_65.csv

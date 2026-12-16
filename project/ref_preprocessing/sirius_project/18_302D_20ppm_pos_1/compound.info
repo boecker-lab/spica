@@ -1,0 +1,9 @@
+index	18
+name	302D_20ppm_pos_1
+ionMass	303.0867407615144
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	73.377:57.258,129.779
+confidenceScore	0.1294612557005828
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

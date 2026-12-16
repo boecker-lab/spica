@@ -1,0 +1,9 @@
+index	4
+name	194F_20ppm_pos_1
+ionMass	195.08658478505552
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{[M + H]+,[M + Na]+}
+rt	14.923:0.261,135.593
+confidenceScore	0.2534003893898731
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

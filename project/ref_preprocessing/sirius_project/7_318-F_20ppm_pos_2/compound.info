@@ -1,0 +1,9 @@
+index	7
+name	318-F_20ppm_pos_2
+ionMass	319.1292464386049
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	73.303:49.138,129.673
+confidenceScore	0.18290989171933608
+featureId	2
+rankingScoreType	sirius.scores.SiriusScore

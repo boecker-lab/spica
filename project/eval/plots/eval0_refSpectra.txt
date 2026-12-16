@@ -1,0 +1,3 @@
+annotatedRef_wBlank_10ppm.csv: 44 reference spectra used by 111 mixtures
+number of peaks: 4 to 53 (min: 194B_35, 318D_35; max: 302G_65)
+smallest relative intensity: 0.0007 % (194H_35, m/z 104.0131)

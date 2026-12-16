@@ -1,0 +1,9 @@
+index	10
+name	302B_10ppm_pos_1
+ionMass	303.04947787924834
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	71.694:0.263,87.817
+confidenceScore	0.19297560947021214
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

@@ -1,0 +1,11 @@
+row > column	GMM	DBSCAN	HDBSCAN	kmedoids	kmeans	kernel_kmeans_cosine	kernel_kmeans_rbf	kernel_kmeans_poly	kernel_kmeans_laplacian	kmeans_sw_wDist
+GMM	–	<0.001	0.007	0.996	0.985	0.998	0.994	0.989	0.908	0.998
+DBSCAN	1.000	–	1.000	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+HDBSCAN	0.993	<0.001	–	1.000	0.995	0.999	0.999	0.999	0.993	0.998
+kmedoids	0.004	<0.001	<0.001	–	0.028	0.058	0.080	0.048	0.017	0.370
+kmeans	0.015	<0.001	0.005	0.972	–	0.986	0.940	0.911	0.810	0.982
+kernel_kmeans_cosine	0.002	<0.001	<0.001	0.942	0.014	–	0.057	0.003	0.665	0.990
+kernel_kmeans_rbf	0.006	<0.001	<0.001	0.920	0.060	0.943	–	0.383	0.715	0.996
+kernel_kmeans_poly	0.011	<0.001	0.001	0.952	0.089	0.997	0.617	–	0.830	0.998
+kernel_kmeans_laplacian	0.092	<0.001	0.007	0.983	0.190	0.335	0.285	0.170	–	0.930
+kmeans_sw_wDist	0.002	<0.001	0.002	0.630	0.018	0.010	0.004	0.002	0.070	–

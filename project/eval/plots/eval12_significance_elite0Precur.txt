@@ -1,0 +1,3 @@
+row > column	kernel_kmeans_laplacian	kmeans_sw_wDist
+kernel_kmeans_laplacian	–	0.536
+kmeans_sw_wDist	0.464	–

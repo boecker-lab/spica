@@ -1,0 +1,7 @@
+>compound 302EH_1_35->302E
+>formula C15H14N2O5
+>parentmass 303.0989990234375
+>ionization [M+H]+
+
+>collision 35
+303.0989990234375 0.9270039662298543

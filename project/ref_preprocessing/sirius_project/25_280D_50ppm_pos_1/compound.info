@@ -1,0 +1,9 @@
+index	25
+name	280D_50ppm_pos_1
+ionMass	281.09220160685874
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{[M + H]+,[M + CH2O2 + H]+,[M + Na]+}
+rt	65.188:41.026,81.29
+confidenceScore	0.11268703717759596
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

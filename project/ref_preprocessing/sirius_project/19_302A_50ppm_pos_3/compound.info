@@ -1,0 +1,9 @@
+index	19
+name	302A_50ppm_pos_3
+ionMass	303.0135206553759
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	125.556:91.786,133.996
+confidenceScore	0.5741346011274859
+featureId	3
+rankingScoreType	sirius.scores.SiriusScore

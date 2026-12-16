@@ -1,0 +1,8 @@
+>compound 302EG_1_35->302G
+>formula C17H18O5
+>parentmass 303.1240234375
+>ionization [M+H]+
+
+>collision 35
+231.1028594970703 0.18275175217328402
+303.1240234375 1.0

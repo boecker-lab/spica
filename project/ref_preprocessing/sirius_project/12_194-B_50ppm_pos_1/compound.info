@@ -1,0 +1,9 @@
+index	12
+name	194-B_50ppm_pos_1
+ionMass	195.03996703082962
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{[M + H]+,[M + Na]+}
+rt	105.53:41.05,194.17
+confidenceScore	0.16680515450785452
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

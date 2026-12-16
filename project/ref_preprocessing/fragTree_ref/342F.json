@@ -1,0 +1,2931 @@
+{
+  "molecularFormula" : "C18H18N2O5",
+  "root" : "C18H18N2O5",
+  "annotations" : {
+    "nodeBoost" : 0.0,
+    "numberOfUnconsideredCandidates" : 0,
+    "lowestConsideredCandidateScore" : 96.92932577831614,
+    "recalibration" : {
+      "separate" : [ "0.9999966494988336x + 1.8966902742079128E-4", "0.9999936883753165x + 6.478292708962385E-4", "0.9999975102079877x + 7.631572066202352E-5", "0.9999952591357184x + 4.371386019812462E-4" ],
+      "merged" : "0.9999951385806015x + 4.589724326677924E-4"
+    },
+    "precursorIonType" : "[M + H]+",
+    "statistics" : {
+      "explainedIntensity" : 0.9128258360971455,
+      "explainedIntensityOfExplainablePeaks" : 0.9258189953043503,
+      "ratioOfExplainedPeaks" : 0.8448275862068966
+    }
+  },
+  "fragments" : [ {
+    "id" : 0,
+    "molecularFormula" : "C18H18N2O5",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.2753076800678035 ppm (-9.446598113527216E-5 m/z)",
+    "recalibratedMassDeviation" : "-2.542694132954056 ppm (-8.724694905595243E-4 m/z)",
+    "relativeIntensity" : 1.0,
+    "mz" : 343.1287536621094,
+    "recalibratedMass" : 343.12797565859995,
+    "peaks" : [ {
+      "intensity" : 6.84372634E8,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 343.12934989835907
+    }, {
+      "intensity" : 3.08182223125E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 343.12945001890506
+    } ],
+    "isotopes" : {
+      "score" : 5.917477413512959,
+      "mz" : [ 343.1287536621094, 344.1322250582739, 345.13421112821584 ],
+      "relInt" : [ 1.0, 0.20202167006665633, 0.021614711169335336 ]
+    },
+    "score" : 6.89526902250519,
+    "scores" : {
+      "Chemical Prior" : 1.0,
+      "MS-Isotopes" : 5.917477413512959,
+      "CommonRootLoss" : 0.0,
+      "Mass Deviation" : -0.022208391007769265,
+      "CarbohydrogenCompound" : 0.0,
+      "motif-search" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "BeautificationScorer" : -0.0,
+      "ImplicitAdductPeakScore" : 0.0,
+      "IntrinsicallyChargedScorer" : 0.0,
+      "StrangeElementRootScorer" : 0.0
+    }
+  }, {
+    "id" : 1,
+    "molecularFormula" : "C18H16N2O4",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.8773855494236893 ppm (6.103735130977839E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.8897344890449236 ppm (-2.892686924269583E-4 m/z)",
+    "relativeIntensity" : 0.04887772574650438,
+    "mz" : 325.11889381760363,
+    "recalibratedMass" : 325.1179941753981,
+    "peaks" : [ {
+      "intensity" : 2.2435231375E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 325.11889381760363
+    }, {
+      "intensity" : 1.252167115625E7,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 325.1189068418949
+    } ],
+    "score" : 0.8742629843177291,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.03676783122064082,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.0,
+      "ClippedPeakIsNoiseScorer" : 1.41103081553837,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 2,
+    "molecularFormula" : "C11H10N2O4",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.533949586182605 ppm (5.956604169909951E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.009696323152049853 ppm (-2.2793275888943754E-6 m/z)",
+    "relativeIntensity" : 0.13847437158418,
+    "mz" : 235.07192891250753,
+    "recalibratedMass" : 235.07133097276295,
+    "peaks" : [ {
+      "intensity" : 5700784.046875,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 235.07188231498787
+    }, {
+      "intensity" : 2330609.09375,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 235.0718990102904
+    }, {
+      "intensity" : 9.100421125E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 235.07192891250753
+    } ],
+    "score" : 1.5381734932588234,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -3.8697697891997967E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.0,
+      "ClippedPeakIsNoiseScorer" : 2.0385604702377433,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 3,
+    "molecularFormula" : "C10H10N2O3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.457895799221577 ppm (5.089735104775173E-4 m/z)",
+    "recalibratedMassDeviation" : "0.023329794632296154 ppm (4.831050432585471E-6 m/z)",
+    "relativeIntensity" : 0.2822437631392708,
+    "mz" : 207.07692760560099,
+    "recalibratedMass" : 207.07642346314094,
+    "peaks" : [ {
+      "intensity" : 2.06037344375E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 207.07691399917292
+    }, {
+      "intensity" : 4560439.7109375,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 207.07691949633164
+    }, {
+      "intensity" : 1.766939845E8,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 207.07692760560099
+    } ],
+    "score" : 2.1179215063260517,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -9.31590625251244E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.0,
+      "ClippedPeakIsNoiseScorer" : 2.618853096951303,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 4,
+    "molecularFormula" : "C11H8O4",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.6189757942083634 ppm (5.370211757167453E-4 m/z)",
+    "recalibratedMassDeviation" : "0.19346393198024062 ppm (3.966969700286427E-5 m/z)",
+    "relativeIntensity" : 0.03259995388336769,
+    "mz" : 205.05007220926626,
+    "recalibratedMass" : 205.04957485778755,
+    "peaks" : [ {
+      "intensity" : 2965661.62109375,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 205.05003240537147
+    }, {
+      "intensity" : 2.03495273125E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 205.05007220926626
+    } ],
+    "score" : 0.7949445582906993,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.007777794416846115,
+      "CarbohydrogenFragment" : 0.09986423311515791,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.0,
+      "ClippedPeakIsNoiseScorer" : 1.2028581195923875,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 5,
+    "molecularFormula" : "C9H10N2O3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.610855645421933 ppm (5.093176986292747E-4 m/z)",
+    "recalibratedMassDeviation" : "0.23263314544221844 ppm (4.5381251425169467E-5 m/z)",
+    "relativeIntensity" : 0.06455312373243052,
+    "mz" : 195.07692794978914,
+    "recalibratedMass" : 195.07646401334193,
+    "peaks" : [ {
+      "intensity" : 4738514.6328125,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 195.07690662672707
+    }, {
+      "intensity" : 4.0920270125E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 195.07692794978914
+    }, {
+      "intensity" : 509019.08203125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 195.07693120675913
+    } ],
+    "score" : 1.1034205877658347,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.009134404808130731,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.04923072050210853,
+      "ClippedPeakIsNoiseScorer" : 1.563324272071857,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 6,
+    "molecularFormula" : "C9H8N2O3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.490249972608308 ppm (4.8077077087782527E-4 m/z)",
+    "recalibratedMassDeviation" : "0.013634005906349769 ppm (2.632191694829089E-6 m/z)",
+    "relativeIntensity" : 0.055981874476905856,
+    "mz" : 193.0612493388614,
+    "recalibratedMass" : 193.0607712002822,
+    "peaks" : [ {
+      "intensity" : 147436.6103515625,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 193.06120179673437
+    }, {
+      "intensity" : 105319.947265625,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 193.06121727772538
+    }, {
+      "intensity" : 2.11515471875E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 193.0612493388614
+    }, {
+      "intensity" : 1.8633421E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 193.06127157821382
+    } ],
+    "score" : 1.053115392313899,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -5.253219935976238E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.06938750661138604,
+      "ClippedPeakIsNoiseScorer" : 1.4842532076961106,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 7,
+    "molecularFormula" : "C10H9NO3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.621403112676071 ppm (5.034824707479402E-4 m/z)",
+    "recalibratedMassDeviation" : "0.2584224961598493 ppm (4.9634063827852515E-5 m/z)",
+    "relativeIntensity" : 0.005143846444468416,
+    "mz" : 192.06602308256126,
+    "recalibratedMass" : 192.06556923415434,
+    "peaks" : [ {
+      "intensity" : 488360.310546875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 192.06595864310023
+    }, {
+      "intensity" : 3190471.6328125,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 192.06602308256126
+    } ],
+    "score" : -0.05300449763481824,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.009998861235830757,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.07933976917438734,
+      "ClippedPeakIsNoiseScorer" : 0.37765459442662513,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 8,
+    "molecularFormula" : "C9H9NO3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.289158849927489 ppm (4.121995213495211E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.008011338104136255 ppm (-1.4425657468564168E-6 m/z)",
+    "relativeIntensity" : 0.01227250571114291,
+    "mz" : 180.06593179961186,
+    "recalibratedMass" : 180.06551815752476,
+    "peaks" : [ {
+      "intensity" : 1423618.263671875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 180.0659114586747
+    }, {
+      "intensity" : 7165848.421875,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 180.06593179961186
+    }, {
+      "intensity" : 187717.18310546875,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 180.06596023884066
+    } ],
+    "score" : 0.44625397128358646,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -2.8783304135406295E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.19934068200388144,
+      "ClippedPeakIsNoiseScorer" : 0.7472011223210591,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 9,
+    "molecularFormula" : "C8H6N2O3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.415413255830874 ppm (4.324689972179385E-4 m/z)",
+    "recalibratedMassDeviation" : "0.11604303756766572 ppm (2.0776941823896777E-5 m/z)",
+    "relativeIntensity" : 0.011334404785120041,
+    "mz" : 179.04555097308773,
+    "recalibratedMass" : 179.04513928103233,
+    "peaks" : [ {
+      "intensity" : 2925809.2734375,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 179.04553691841903
+    }, {
+      "intensity" : 5180453.390625,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 179.04555097308773
+    } ],
+    "score" : 0.4176440486316392,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.00416159666970578,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.2095444902691228,
+      "ClippedPeakIsNoiseScorer" : 0.7122611550322221,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 10,
+    "molecularFormula" : "C9H7NO3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.37654488905168 ppm (4.2314451306424417E-4 m/z)",
+    "recalibratedMassDeviation" : "0.09129928449260477 ppm (1.625582717679208E-5 m/z)",
+    "relativeIntensity" : 0.14209933482520934,
+    "mz" : 178.05029268060358,
+    "recalibratedMass" : 178.0498857919177,
+    "peaks" : [ {
+      "intensity" : 6893219.265625,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 178.050259481774
+    }, {
+      "intensity" : 4.7518691125E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 178.05029268060358
+    }, {
+      "intensity" : 297448.314453125,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 178.05029795269553
+    }, {
+      "intensity" : 4.691878625E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 178.0502992084017
+    } ],
+    "score" : 1.7933490065606874,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.02044800000000002,
+      "Mass Deviation" : -0.0032530923764125005,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.21949707319396428,
+      "ClippedPeakIsNoiseScorer" : 2.0566570257431356,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 11,
+    "molecularFormula" : "C9H6NO3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.376236645276336 ppm (4.206947935756489E-4 m/z)",
+    "recalibratedMassDeviation" : "0.09705509900077161 ppm (1.7182834824325255E-5 m/z)",
+    "relativeIntensity" : 0.00792421265328531,
+    "mz" : 177.04246519888412,
+    "recalibratedMass" : 177.04206168692536,
+    "peaks" : [ {
+      "intensity" : 5185989.15625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 177.04246519888412
+    }, {
+      "intensity" : 481335.27685546875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 177.04249249020216
+    } ],
+    "score" : 0.28419293269715173,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.0034392387792177895,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.22957534801115886,
+      "ClippedPeakIsNoiseScorer" : 0.5580568234652107,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 12,
+    "molecularFormula" : "C9H8O3",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.2100422434567286 ppm (3.647784901090745E-4 m/z)",
+    "recalibratedMassDeviation" : "0.008667413300684228 ppm (1.4305966260508285E-6 m/z)",
+    "relativeIntensity" : 0.027336462969029283,
+    "mz" : 165.05498534658062,
+    "recalibratedMass" : 165.05462199868714,
+    "peaks" : [ {
+      "intensity" : 6195466.140625,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 165.05497330645767
+    }, {
+      "intensity" : 1.335532221875E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 165.05498534658062
+    } ],
+    "score" : 1.0307027321384252,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -2.8544417870764573E-4,
+      "CarbohydrogenFragment" : 0.06507679024374924,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.3494501465341937,
+      "ClippedPeakIsNoiseScorer" : 1.11646123953919,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 13,
+    "molecularFormula" : "C9H9NO2",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.1657805565022477 ppm (3.553416957515765E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.028702404741235973 ppm (-4.709220775112044E-6 m/z)",
+    "relativeIntensity" : 0.013573314158854221,
+    "mz" : 164.0709603217863,
+    "recalibratedMass" : 164.07060027086976,
+    "peaks" : [ {
+      "intensity" : 9036810.3125,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 164.0709603217863
+    }, {
+      "intensity" : 670699.8637695312,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 164.07097398147252
+    } ],
+    "score" : 0.6502079232348053,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -9.402362598211148E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.35929039678213703,
+      "ClippedPeakIsNoiseScorer" : 0.7918577627124893,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 14,
+    "molecularFormula" : "C9H8N2O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.0963247988139577 ppm (3.376577123219704E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.07662935760846498 ppm (-1.2342761664285717E-5 m/z)",
+    "relativeIntensity" : 0.010399916866343123,
+    "mz" : 161.07127698580285,
+    "recalibratedMass" : 161.07092698532887,
+    "peaks" : [ {
+      "intensity" : 3214053.64453125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 161.07127480657752
+    }, {
+      "intensity" : 4223871.8046875,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 161.07127698580285
+    } ],
+    "score" : 1.2853674458748339,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.02044800000000002,
+      "Mass Deviation" : -0.002468090574976206,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.3892872301419714,
+      "ClippedPeakIsNoiseScorer" : 0.6747455534553541,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.7033547528524844,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 15,
+    "molecularFormula" : "C10H6O2",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.1284197269448826 ppm (3.3851322649525173E-4 m/z)",
+    "recalibratedMassDeviation" : "0.13608768217303785 ppm (2.1643939874138596E-5 m/z)",
+    "relativeIntensity" : 0.02852313468641477,
+    "mz" : 159.04439439731703,
+    "recalibratedMass" : 159.0440775280304,
+    "peaks" : [ {
+      "intensity" : 598260.24609375,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 159.04438493413193
+    }, {
+      "intensity" : 1.9801224875E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 159.04439439731703
+    } ],
+    "score" : 1.1159213104381096,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.004336003794945556,
+      "CarbohydrogenFragment" : 0.07359287151155647,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.40955605602682965,
+      "ClippedPeakIsNoiseScorer" : 1.137108386694669,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 16,
+    "molecularFormula" : "C8H8N2O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.9210517681354344 ppm (2.8637354171223706E-4 m/z)",
+    "recalibratedMassDeviation" : "0.11260204378795424 ppm (1.678569432783661E-5 m/z)",
+    "relativeIntensity" : 0.009576573978930417,
+    "mz" : 149.07122570163224,
+    "recalibratedMass" : 149.07095611378486,
+    "peaks" : [ {
+      "intensity" : 4553962.8046875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 149.07122570163224
+    }, {
+      "intensity" : 2295115.33984375,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 149.07122831829355
+    } ],
+    "score" : 1.2706217981506933,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.00335948317106591,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.5092877429836775,
+      "ClippedPeakIsNoiseScorer" : 0.6390578859804595,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.6256356523576223,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 17,
+    "molecularFormula" : "C9H8O2",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.0243760181546744 ppm (3.0175350485706076E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.05369122221237961 ppm (-8.003197365269443E-6 m/z)",
+    "relativeIntensity" : 0.008199775587403974,
+    "mz" : 149.0600077015954,
+    "recalibratedMass" : 149.05969794489317,
+    "peaks" : [ {
+      "intensity" : 215001.79248046875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 149.05997119883216
+    }, {
+      "intensity" : 5576003.0,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 149.0600077015954
+    }, {
+      "intensity" : 73399.7314453125,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 149.06001715810612
+    } ],
+    "score" : 1.2716055404195699,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.6912219999999998,
+      "Mass Deviation" : -0.0015989565822247414,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.509399922984046,
+      "ClippedPeakIsNoiseScorer" : 0.5725825740177488,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 18,
+    "molecularFormula" : "C8H6N2O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.9353037862924463 ppm (2.845972088891813E-4 m/z)",
+    "recalibratedMassDeviation" : "0.16704798140562918 ppm (2.456529333016988E-5 m/z)",
+    "relativeIntensity" : 0.03423625044877782,
+    "mz" : 147.05557386129942,
+    "recalibratedMass" : 147.05531382938386,
+    "peaks" : [ {
+      "intensity" : 1349950.306640625,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 147.05555227410724
+    }, {
+      "intensity" : 1.20497401875E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 147.05557386129942
+    }, {
+      "intensity" : 1.108576278125E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 147.0555779394771
+    } ],
+    "score" : 1.2518153693329341,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.0049241113377701705,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.5294442613870058,
+      "ClippedPeakIsNoiseScorer" : 1.2272952192836983,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 19,
+    "molecularFormula" : "C9H6O2",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.9418543394317396 ppm (2.855386924807135E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.11877066042600398 ppm (-1.7464517554799386E-5 m/z)",
+    "relativeIntensity" : 0.004476596749986055,
+    "mz" : 147.04434142278302,
+    "recalibratedMass" : 147.04403841957298,
+    "peaks" : [ {
+      "intensity" : 197247.54150390625,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 147.0443007540601
+    }, {
+      "intensity" : 1308194.794921875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 147.04433720194973
+    }, {
+      "intensity" : 1696178.7265625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 147.04434142278302
+    } ],
+    "score" : 0.9937375068994581,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.6468769999999999,
+      "Mass Deviation" : -0.003495815250299917,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.5295565857721698,
+      "ClippedPeakIsNoiseScorer" : 0.32079973637758835,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 20,
+    "molecularFormula" : "C9H7NO",
+    "ion" : "[M + H]+",
+    "massDeviation" : "2.036329516432746 ppm (2.974269768856175E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.015605415747286692 ppm (-2.279327617316085E-6 m/z)",
+    "relativeIntensity" : 0.053889734727031194,
+    "mz" : 146.06033772306742,
+    "recalibratedMass" : 146.06003801676292,
+    "peaks" : [ {
+      "intensity" : 271301.90087890625,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 146.06032764020696
+    }, {
+      "intensity" : 9622162.375,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 146.06032918585726
+    }, {
+      "intensity" : 2.864798125E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 146.06033772306742
+    } ],
+    "score" : 1.5024464368934511,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -4.548668213927716E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.5393966227693259,
+      "ClippedPeakIsNoiseScorer" : 1.4635046809455179,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 21,
+    "molecularFormula" : "C7H6N2O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.644568424529259 ppm (2.2210802956124098E-4 m/z)",
+    "recalibratedMassDeviation" : "0.14043714313238362 ppm (1.8966781652807185E-5 m/z)",
+    "relativeIntensity" : 0.02060322177249302,
+    "mz" : 135.0555113721201,
+    "recalibratedMass" : 135.05530823087219,
+    "peaks" : [ {
+      "intensity" : 3828289.90625,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 135.0554960758673
+    }, {
+      "intensity" : 9993993.0,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 135.0555113721201
+    }, {
+      "intensity" : 912952.916015625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 135.0555320748492
+    } ],
+    "score" : 1.7078299793835008,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.0037976545902543538,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.6494448862787991,
+      "ClippedPeakIsNoiseScorer" : 0.9820467280697341,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.5801360196252219,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 22,
+    "molecularFormula" : "C8H7NO",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.7091558092750248 ppm (2.2912988828238667E-4 m/z)",
+    "recalibratedMassDeviation" : "0.2290536407481114 ppm (3.0706947342196145E-5 m/z)",
+    "relativeIntensity" : 0.03686100972308764,
+    "mz" : 134.06026942597882,
+    "recalibratedMass" : 134.06007100303788,
+    "peaks" : [ {
+      "intensity" : 972621.3271484375,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 134.06026163423056
+    }, {
+      "intensity" : 2.46003875E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 134.06026942597882
+    }, {
+      "intensity" : 789648.28125,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 134.06027561771086
+    } ],
+    "score" : 1.4177475863323852,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.006162732879624,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.6593973057402118,
+      "ClippedPeakIsNoiseScorer" : 1.2645130134717975,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 23,
+    "molecularFormula" : "C7H5N2O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.7362997082882632 ppm (2.3274697716146875E-4 m/z)",
+    "recalibratedMassDeviation" : "0.2565034102095362 ppm (3.43836405249931E-5 m/z)",
+    "relativeIntensity" : 0.011846233136671706,
+    "mz" : 134.0476969790677,
+    "recalibratedMass" : 134.04749861573106,
+    "peaks" : [ {
+      "intensity" : 3533829.6484375,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 134.04767679950362
+    }, {
+      "intensity" : 4532980.90625,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 134.0476969790677
+    }, {
+      "intensity" : 405507.06640625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 134.04770577735738
+    } ],
+    "score" : 0.884252518130871,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.0069056757104806864,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.6595230302093231,
+      "ClippedPeakIsNoiseScorer" : 0.7316351636320286,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 24,
+    "molecularFormula" : "C8H5NO",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.6548908828301154 ppm (2.1851941914974304E-4 m/z)",
+    "recalibratedMassDeviation" : "0.22456421805667515 ppm (2.965245190011956E-5 m/z)",
+    "relativeIntensity" : 0.017930762562821778,
+    "mz" : 132.04460875150968,
+    "recalibratedMass" : 132.04441988454244,
+    "peaks" : [ {
+      "intensity" : 1022061.177734375,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 132.0446046151693
+    }, {
+      "intensity" : 1.086183E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 132.04460875150968
+    }, {
+      "intensity" : 940026.25390625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 132.04462081732825
+    } ],
+    "score" : 1.0913415885926623,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.00594985244289472,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.679553912484903,
+      "ClippedPeakIsNoiseScorer" : 0.9177375285506539,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 25,
+    "molecularFormula" : "C8H8O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.2197141842001407 ppm (1.4766462329873775E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.5641161758859671 ppm (-6.829456859236416E-5 m/z)",
+    "relativeIntensity" : 0.11303611519630585,
+    "mz" : 121.06493899271383,
+    "recalibratedMass" : 121.06472303352194,
+    "peaks" : [ {
+      "intensity" : 203305.38916015625,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 121.06490792088019
+    }, {
+      "intensity" : 114258.35107421875,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 121.0649106132534
+    }, {
+      "intensity" : 1.598117803125E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 121.06491992689004
+    }, {
+      "intensity" : 6.454365425E7,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 121.06493899271383
+    } ],
+    "score" : 3.1355279276447883,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.6468769999999999,
+      "Mass Deviation" : -0.01380909615858736,
+      "CarbohydrogenFragment" : 0.31130758972198,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.7893506100728616,
+      "ClippedPeakIsNoiseScorer" : 1.901801824008534,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 26,
+    "molecularFormula" : "C7H6NO",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.129710969023393 ppm (1.367541699011099E-4 m/z)",
+    "recalibratedMassDeviation" : "0.0 ppm (0.0 m/z)",
+    "relativeIntensity" : 0.019891340342032885,
+    "mz" : 121.05235201826044,
+    "recalibratedMass" : 121.05221526409053,
+    "peaks" : [ {
+      "intensity" : 826779.232421875,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 121.05230450871348
+    }, {
+      "intensity" : 1.33993255E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 121.05235201826044
+    } ],
+    "score" : 1.322910545367868,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.06776500000000008,
+      "Mass Deviation" : 0.0,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.7894764798173957,
+      "ClippedPeakIsNoiseScorer" : 0.9656690655504724,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 27,
+    "molecularFormula" : "C6H4N2O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "0.9188020923948006 ppm (1.1121157594118358E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.040619996620169685 ppm (-4.9166295355007605E-6 m/z)",
+    "relativeIntensity" : 0.0051982345380020166,
+    "mz" : 121.03975041166647,
+    "recalibratedMass" : 121.039634283461,
+    "peaks" : [ {
+      "intensity" : 2269387.55859375,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 121.03975041166647
+    }, {
+      "intensity" : 1448342.251953125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 121.03977937540519
+    } ],
+    "score" : 0.6706006802629553,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -9.816877921084131E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.7896024958833352,
+      "ClippedPeakIsNoiseScorer" : 0.38197987217172846,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 28,
+    "molecularFormula" : "C7H5NO",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.0380674256430036 ppm (1.2461430048915645E-4 m/z)",
+    "recalibratedMassDeviation" : "0.12301821452169587 ppm (1.476764836638722E-5 m/z)",
+    "relativeIntensity" : 0.10624050141372639,
+    "mz" : 120.04451484639102,
+    "recalibratedMass" : 120.0444049997389,
+    "peaks" : [ {
+      "intensity" : 5.802401925E7,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 120.04451484639102
+    }, {
+      "intensity" : 1.74524245E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 120.04452433482432
+    }, {
+      "intensity" : 505791.43115234375,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 120.04453626685816
+    } ],
+    "score" : 2.4249757785186485,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.2666179999999998,
+      "Mass Deviation" : -0.0029544042287766646,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.7995548515360897,
+      "ClippedPeakIsNoiseScorer" : 1.8617573312113356,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 29,
+    "molecularFormula" : "C7H6N2",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.1071018436551014 ppm (1.318121062041655E-4 m/z)",
+    "recalibratedMassDeviation" : "0.03780439646178715 ppm (4.501005776091915E-6 m/z)",
+    "relativeIntensity" : 0.045974669387553894,
+    "mz" : 119.06050645619673,
+    "recalibratedMass" : 119.0603791450963,
+    "peaks" : [ {
+      "intensity" : 3085607.89453125,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 119.06048965926752
+    }, {
+      "intensity" : 2.5326098E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 119.06050645619673
+    }, {
+      "intensity" : 4468957.2734375,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 119.06051326098714
+    } ],
+    "score" : 1.687105499123083,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -8.986270433338047E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.8093949354380328,
+      "ClippedPeakIsNoiseScorer" : 1.378609190728384,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 30,
+    "molecularFormula" : "C8H6O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.1198327365521803 ppm (1.3331527493676276E-4 m/z)",
+    "recalibratedMassDeviation" : "0.05088170269638564 ppm (6.057423320271482E-6 m/z)",
+    "relativeIntensity" : 0.013556535909685188,
+    "mz" : 119.04927457936547,
+    "recalibratedMass" : 119.04914732151386,
+    "peaks" : [ {
+      "intensity" : 4524090.4375,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 119.04926292391994
+    }, {
+      "intensity" : 241677.63525390625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 119.04926954516004
+    }, {
+      "intensity" : 4929742.453125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 119.04927457936547
+    } ],
+    "score" : 1.9571882726761185,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.8575840000000001,
+      "Mass Deviation" : -0.0012097415842260483,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.8095072542063453,
+      "ClippedPeakIsNoiseScorer" : 0.7913067600539992,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 31,
+    "molecularFormula" : "C7H4NO",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.1048496021161043 ppm (1.315176470058077E-4 m/z)",
+    "recalibratedMassDeviation" : "0.03628654062056274 ppm (4.319425315202352E-6 m/z)",
+    "relativeIntensity" : 0.00708284467336216,
+    "mz" : 119.03669671773754,
+    "recalibratedMass" : 119.03656951951585,
+    "peaks" : [ {
+      "intensity" : 2868490.9140625,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 119.03669671773754
+    }, {
+      "intensity" : 2069110.84765625,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 119.03669685368656
+    }, {
+      "intensity" : 127983.9853515625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 119.03671659963452
+    } ],
+    "score" : 0.8194067342062598,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -8.623432313532881E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.8096330328226247,
+      "ClippedPeakIsNoiseScorer" : 0.5106360446149883,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 32,
+    "molecularFormula" : "C8H7N",
+    "ion" : "[M + H]+",
+    "massDeviation" : "1.0929664756118582 ppm (1.2904136534075406E-4 m/z)",
+    "recalibratedMassDeviation" : "0.05461915995144365 ppm (6.448618336207801E-6 m/z)",
+    "relativeIntensity" : 0.01150133433509852,
+    "mz" : 118.06525471745587,
+    "recalibratedMass" : 118.06513212470887,
+    "peaks" : [ {
+      "intensity" : 250921.34521484375,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 118.0652371093156
+    }, {
+      "intensity" : 1261246.494140625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 118.06523813450198
+    }, {
+      "intensity" : 6713481.3125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 118.06525471745587
+    } ],
+    "score" : 1.0367248999012453,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.0012879684627601967,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.8193474528254412,
+      "ClippedPeakIsNoiseScorer" : 0.7186654155385643,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 33,
+    "molecularFormula" : "C8H5N",
+    "ion" : "[M + H]+",
+    "massDeviation" : "0.8829294312271323 ppm (1.024635879645075E-4 m/z)",
+    "recalibratedMassDeviation" : "-0.09110864616822793 ppm (-1.0573109648248646E-5 m/z)",
+    "relativeIntensity" : 0.00818956345525674,
+    "mz" : 116.0495780756785,
+    "recalibratedMass" : 116.04946503898088,
+    "peaks" : [ {
+      "intensity" : 1150576.1484375,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 116.04957375100602
+    }, {
+      "intensity" : 4617605.3125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 116.0495780756785
+    }, {
+      "intensity" : 88919.439453125,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 116.0496504903002
+    } ],
+    "score" : 0.9094430595732679,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.0021134809279116156,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.8395042192432149,
+      "ClippedPeakIsNoiseScorer" : 0.5720523212579646,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 34,
+    "molecularFormula" : "C7H8O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "0.4943608299945182 ppm (5.391738741877816E-5 m/z)",
+    "recalibratedMassDeviation" : "-1.117093894204997 ppm (-1.218354763636853E-4 m/z)",
+    "relativeIntensity" : 0.017544553968930333,
+    "mz" : 109.06484524547795,
+    "recalibratedMass" : 109.06466949261417,
+    "peaks" : [ {
+      "intensity" : 100745.15673828125,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 109.0647816076564
+    }, {
+      "intensity" : 63212.951171875,
+      "ce" : "15 eV (corrected 15 eV)",
+      "spectrum" : 2,
+      "mz" : 109.06483213972321
+    }, {
+      "intensity" : 5938954.5,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 109.06483661562548
+    }, {
+      "intensity" : 6444791.96875,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 109.06484524547795
+    } ],
+    "score" : 2.1497912342746988,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.8575840000000001,
+      "Mass Deviation" : -0.02489735488440863,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.9093515475452205,
+      "ClippedPeakIsNoiseScorer" : 0.9077530416138868,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 35,
+    "molecularFormula" : "C6H4O2",
+    "ion" : "[M + H]+",
+    "massDeviation" : "0.42581483910474416 ppm (4.6425932850979734E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.30565034889535125 ppm (-3.33245600927512E-5 m/z)",
+    "relativeIntensity" : 0.014208522164535196,
+    "mz" : 109.02845224602339,
+    "recalibratedMass" : 109.02837249553045,
+    "peaks" : [ {
+      "intensity" : 147357.67822265625,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 109.02842018129084
+    }, {
+      "intensity" : 228788.92431640625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 109.02844795398502
+    }, {
+      "intensity" : 9785658.53125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 109.02845224602339
+    } ],
+    "score" : 1.9462440625970274,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.7309389999999998,
+      "Mass Deviation" : -0.006691558295594933,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.909715477539766,
+      "ClippedPeakIsNoiseScorer" : 0.8122811433528565,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 36,
+    "molecularFormula" : "C7H6O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "0.3106123095618946 ppm (3.3250791332761764E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.3467213930443279 ppm (-3.711621451429892E-5 m/z)",
+    "relativeIntensity" : 0.03686722050923197,
+    "mz" : 107.04917451488187,
+    "recalibratedMass" : 107.04910414787602,
+    "peaks" : [ {
+      "intensity" : 6921796.1015625,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 107.04915604591632
+    }, {
+      "intensity" : 1.877263575E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 107.04917451488187
+    }, {
+      "intensity" : 672667.154296875,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 107.04918447986682
+    } ],
+    "score" : 2.5369561771330407,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.7269130000000001,
+      "Mass Deviation" : -0.007458542959255084,
+      "CarbohydrogenFragment" : 0.1233950607221963,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.9295082548511813,
+      "ClippedPeakIsNoiseScorer" : 1.2645984045189178,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 37,
+    "molecularFormula" : "C6H5N2",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.002904180522182629 ppm (-3.07995748016765E-7 m/z)",
+    "recalibratedMassDeviation" : "-0.20596032225923624 ppm (-2.1842612795808236E-5 m/z)",
+    "relativeIntensity" : 0.007782385221861068,
+    "mz" : 106.05254930409478,
+    "recalibratedMass" : 106.05252776947773,
+    "peaks" : [ {
+      "intensity" : 5121463.83203125,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 106.05254930409478
+    }, {
+      "intensity" : 444426.9189453125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 106.05258382846975
+    } ],
+    "score" : 0.985497194633176,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.004375977706636908,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.9394745069590522,
+      "ClippedPeakIsNoiseScorer" : 0.5503986653807607,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 38,
+    "molecularFormula" : "C6H4N2",
+    "ion" : "[M + H]+",
+    "massDeviation" : "0.12330215382936709 ppm (1.2952242386177204E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.021147611580971833 ppm (-2.2214449870716635E-6 m/z)",
+    "relativeIntensity" : 0.06799167556360597,
+    "mz" : 105.04473753233292,
+    "recalibratedMass" : 105.04472235864554,
+    "peaks" : [ {
+      "intensity" : 3.76587926875E7,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 105.04473753233292
+    }, {
+      "intensity" : 260425.98095703125,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 105.04474327993742
+    }, {
+      "intensity" : 1.0707806E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 105.04474727768995
+    } ],
+    "score" : 2.251363108763952,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.20951500000000012,
+      "Mass Deviation" : -4.4331053951887915E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.9495526246766708,
+      "ClippedPeakIsNoiseScorer" : 1.5927387946268,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 39,
+    "molecularFormula" : "C7H5N",
+    "ion" : "[M + H]+",
+    "massDeviation" : "0.10680958804190209 ppm (1.1113482813129849E-5 m/z)",
+    "recalibratedMassDeviation" : "0.021349890776248413 ppm (2.2214449870716635E-6 m/z)",
+    "relativeIntensity" : 0.03182241406412587,
+    "mz" : 104.04948672557335,
+    "recalibratedMass" : 104.04947783353552,
+    "peaks" : [ {
+      "intensity" : 4067105.9453125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 104.04948483060872
+    }, {
+      "intensity" : 1.868577409375E7,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 104.04948672557335
+    }, {
+      "intensity" : 6219.525390625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 104.04963684082031
+    } ],
+    "score" : 1.6499421079963073,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -4.4331053951887915E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.9595051327442665,
+      "ClippedPeakIsNoiseScorer" : 1.1908802857915597,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 40,
+    "molecularFormula" : "C8H6",
+    "ion" : "[M + H]+",
+    "massDeviation" : "0.020217753464323803 ppm (2.0835249898709662E-6 m/z)",
+    "recalibratedMassDeviation" : "-0.47881596225761885 ppm (-4.934398506861726E-5 m/z)",
+    "relativeIntensity" : 0.004390361212812419,
+    "mz" : 103.05422872761552,
+    "recalibratedMass" : 103.05417730010547,
+    "peaks" : [ {
+      "intensity" : 1237463.013671875,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 103.05422058051587
+    }, {
+      "intensity" : 1801118.216796875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 103.05422872761552
+    }, {
+      "intensity" : 101364.96484375,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 103.05424765372565
+    } ],
+    "score" : 0.7723983319708332,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.009939851684253997,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 0.9694577127238448,
+      "ClippedPeakIsNoiseScorer" : 0.3128804709312423,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 41,
+    "molecularFormula" : "C6H6O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.68179084776369 ppm (-6.480359041916017E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.1776809281455774 ppm (-1.6888416638494164E-5 m/z)",
+    "relativeIntensity" : 0.018563459819066833,
+    "mz" : 95.04907646050012,
+    "recalibratedMass" : 95.0491243756739,
+    "peaks" : [ {
+      "intensity" : 9365793.78125,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 95.04907646050012
+    }, {
+      "intensity" : 3759630.17578125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 95.04908561279461
+    }, {
+      "intensity" : 150992.76708984375,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 95.04911829056189
+    } ],
+    "score" : 2.264203651449535,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.7843840000000002,
+      "Mass Deviation" : -0.0033801111381184844,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.0495092353949989,
+      "ClippedPeakIsNoiseScorer" : 0.9336905271926542,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 42,
+    "molecularFormula" : "C7H8",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.7007532726021451 ppm (-6.521897498146245E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.7447282842663853 ppm (-6.931171797930347E-5 m/z)",
+    "relativeIntensity" : 0.013386137275062675,
+    "mz" : 93.06981148911555,
+    "recalibratedMass" : 93.06980739637255,
+    "peaks" : [ {
+      "intensity" : 2908251.94140625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 93.0698113255969
+    }, {
+      "intensity" : 6575913.171875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 93.06981148911555
+    }, {
+      "intensity" : 89477.8671875,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 93.06981176331286
+    } ],
+    "score" : 1.3409601232746535,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.014017589789831907,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.0693018851088445,
+      "ClippedPeakIsNoiseScorer" : 0.7856758279556411,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 43,
+    "molecularFormula" : "C6H4O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.7819920480760547 ppm (-7.275139343221326E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.8241297211607829 ppm (-7.66716019739988E-5 m/z)",
+    "relativeIntensity" : 0.004944575715865768,
+    "mz" : 93.0334184486971,
+    "recalibratedMass" : 93.03341452848856,
+    "peaks" : [ {
+      "intensity" : 355771.35546875,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 93.03340360115496
+    }, {
+      "intensity" : 3053811.71484375,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 93.0334184486971
+    }, {
+      "intensity" : 126732.27001953125,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 93.03344549298548
+    } ],
+    "score" : 1.6465101845855497,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.7309389999999998,
+      "Mass Deviation" : -0.015528689725562586,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.069665815513029,
+      "ClippedPeakIsNoiseScorer" : 0.3614340587980835,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 44,
+    "molecularFormula" : "C6H5N",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.991725159827477 ppm (-9.12876903811366E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.2655049580551255 ppm (-2.443958567255322E-5 m/z)",
+    "relativeIntensity" : 0.006263591088560251,
+    "mz" : 92.04938432440015,
+    "recalibratedMass" : 92.04945117250486,
+    "peaks" : [ {
+      "intensity" : 3265309.3984375,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 92.04938432440015
+    }, {
+      "intensity" : 1214353.67578125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 92.04938689415997
+    } ],
+    "score" : 1.0337780945829822,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.004898790664805749,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.0795061567559985,
+      "ClippedPeakIsNoiseScorer" : 0.4591707284917894,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 45,
+    "molecularFormula" : "C6H3O",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-1.0499711554882327 ppm (-9.662419358846819E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.3219296278163273 ppm (-2.962577892162699E-5 m/z)",
+    "relativeIntensity" : 0.00655023980233089,
+    "mz" : 92.02556954389695,
+    "recalibratedMass" : 92.02563654231162,
+    "peaks" : [ {
+      "intensity" : 2771124.8125,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 92.02556954389695
+    }, {
+      "intensity" : 1913546.80078125,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 92.02559387868429
+    } ],
+    "score" : 1.0516512500858974,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.005944468883196261,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.0797443045610304,
+      "ClippedPeakIsNoiseScorer" : 0.4778514144080632,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 46,
+    "molecularFormula" : "C7H6",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.8756988569393669 ppm (-7.973601236699324E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.07255394226026436 ppm (-6.606342623172168E-6 m/z)",
+    "relativeIntensity" : 0.09231068167321362,
+    "mz" : 91.05414690807817,
+    "recalibratedMass" : 91.05422003774791,
+    "peaks" : [ {
+      "intensity" : 3.2499131625E7,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 91.05414690807817
+    }, {
+      "intensity" : 2412871.41015625,
+      "ce" : "35 eV (corrected 35 eV)",
+      "spectrum" : 0,
+      "mz" : 91.05415713463657
+    }, {
+      "intensity" : 3.11077524375E7,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 91.05415845402125
+    } ],
+    "score" : 2.6423611744930824,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.0013195118802448366,
+      "CarbohydrogenFragment" : 0.28060471724299607,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.0894585309192184,
+      "ClippedPeakIsNoiseScorer" : 1.773617438211113,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 47,
+    "molecularFormula" : "C6H4N",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.8299059257385726 ppm (-7.55559426011132E-5 m/z)",
+    "recalibratedMassDeviation" : "-0.025778573822792646 ppm (-2.346923849927407E-6 m/z)",
+    "relativeIntensity" : 0.008743374549684811,
+    "mz" : 91.04157502414793,
+    "recalibratedMass" : 91.04164823316668,
+    "peaks" : [ {
+      "intensity" : 6065684.53125,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 91.04157502414793
+    }, {
+      "intensity" : 187497.0,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 91.0415880751106
+    } ],
+    "score" : 1.1890845841545525,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -4.68362764069649E-4,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.0895842497585206,
+      "ClippedPeakIsNoiseScorer" : 0.5999686971601017,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 48,
+    "molecularFormula" : "C6H3N",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.823422142523388 ppm (-7.413578448733915E-5 m/z)",
+    "recalibratedMassDeviation" : "0.06035774108212622 ppm (5.43423865906334E-6 m/z)",
+    "relativeIntensity" : 0.009371421140653747,
+    "mz" : 90.03375141230605,
+    "recalibratedMass" : 90.03383098232919,
+    "peaks" : [ {
+      "intensity" : 6427392.703125,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 90.03375141230605
+    }, {
+      "intensity" : 274962.00732421875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 90.0337524745911
+    } ],
+    "score" : 1.2283079722434396,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.001085149144916772,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.0996624858769395,
+      "ClippedPeakIsNoiseScorer" : 0.629730635511417,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  }, {
+    "id" : 49,
+    "molecularFormula" : "C7H4",
+    "ion" : "[M + H]+",
+    "massDeviation" : "-0.8849285534358992 ppm (-7.879270904709301E-5 m/z)",
+    "recalibratedMassDeviation" : "0.0792800282279174 ppm (7.058981424279409E-6 m/z)",
+    "relativeIntensity" : 0.011128018254220199,
+    "mz" : 89.03849778738149,
+    "recalibratedMass" : 89.03858363907196,
+    "peaks" : [ {
+      "intensity" : 649712.935546875,
+      "ce" : "65 eV (corrected 65 eV)",
+      "spectrum" : 3,
+      "mz" : 89.03849219762265
+    }, {
+      "intensity" : 7308943.96875,
+      "ce" : "120 eV (corrected 120 eV)",
+      "spectrum" : 1,
+      "mz" : 89.03849778738149
+    } ],
+    "score" : 1.3124288547783123,
+    "scores" : {
+      "TreeSizeScorer" : -0.5,
+      "StrangeElementSmallFragmentScorer" : 0.0,
+      "Common Fragments" : 0.0,
+      "Mass Deviation" : -0.0014100465134049697,
+      "CarbohydrogenFragment" : 0.0,
+      "MS2-Isotopes" : 0.0,
+      "FragmentSizeScorer" : 1.1096150221261851,
+      "ClippedPeakIsNoiseScorer" : 0.7042238791655321,
+      "StrangeElementFragmentScorer" : 0.0,
+      "CommonRootLoss" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "Predefined" : 0.0,
+      "ImplicitAdductPeakScore" : 0.0
+    }
+  } ],
+  "losses" : [ {
+    "source" : 0,
+    "target" : 1,
+    "molecularFormula" : "H2O",
+    "score" : 1.15628308818676,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.03303755803701769,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.3660374357625415,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.4776564237534635,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 1,
+    "target" : 2,
+    "molecularFormula" : "C7H6",
+    "score" : -2.5816874118993414,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.10739485884130495,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.005904186963031448,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -2.694804625936435,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 2,
+    "target" : 3,
+    "molecularFormula" : "CO",
+    "score" : 1.3325719015588033,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780654150852119,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.03579076083102669,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 2,
+    "target" : 4,
+    "molecularFormula" : "H2N2",
+    "score" : -1.7523074988098142,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.9548151564994773,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.023944571531676704,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -2.694804625936435,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 1,
+    "target" : 5,
+    "molecularFormula" : "C9H6O",
+    "score" : -3.753426026656071,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : -1.0382765217245042,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.03197142115395186,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -2.694804625936435,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 2,
+    "target" : 6,
+    "molecularFormula" : "C2H2O",
+    "score" : -0.43454589072169436,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 1.1055065132838529,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.04796225866072567,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -1.503716687503642,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 2,
+    "target" : 7,
+    "molecularFormula" : "CHNO",
+    "score" : -1.6187765852232583,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 1.1025415387927575,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.03814004023840107,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -2.694804625936435,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 3,
+    "target" : 8,
+    "molecularFormula" : "CHN",
+    "score" : 0.18779405649470382,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8327258510654554,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.04011401041415367,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.6164443263154182,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 5,
+    "target" : 9,
+    "molecularFormula" : "CH4",
+    "score" : 0.27732112566398853,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : -0.2937063011366643,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.03160628316256616,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.5910071678043987,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 5,
+    "target" : 10,
+    "molecularFormula" : "H3N",
+    "score" : 0.2744049831788945,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : -0.11918086459456578,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.035571476582866524,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4175307821975065,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 7,
+    "target" : 11,
+    "molecularFormula" : "CH3",
+    "score" : 0.9242257303653871,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : -0.49484642007319035,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.034128517025618005,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.5469346409632014,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 7,
+    "target" : 12,
+    "molecularFormula" : "CHN",
+    "score" : 0.16946569571097603,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8327279069124511,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.0584444270448772,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.6164443263154182,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 7,
+    "target" : 13,
+    "molecularFormula" : "CO",
+    "score" : 1.3057150220416456,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780680709048987,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.06265029616787121,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 3,
+    "target" : 14,
+    "molecularFormula" : "CH2O2",
+    "score" : 0.18989152849828161,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 1.0842017477749506,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.07310545727815121,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.7274707884995117,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 4,
+    "target" : 15,
+    "molecularFormula" : "CH2O2",
+    "score" : 0.17739358074549139,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 1.0842015232358904,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.08560318049188133,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.7274707884995117,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 5,
+    "target" : 16,
+    "molecularFormula" : "CH2O2",
+    "score" : 0.16594863958753348,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 1.084201321453179,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.09704791986712775,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.7274707884995117,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 4,
+    "target" : 17,
+    "molecularFormula" : "C2O2",
+    "score" : 0.16009731192375742,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.9478574592026296,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.102896850930781,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.5911293228490853,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 6,
+    "target" : 18,
+    "molecularFormula" : "CH2O2",
+    "score" : 0.17847630492709354,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 1.0842015425121208,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.08452047558650957,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.7274707884995117,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 12,
+    "target" : 19,
+    "molecularFormula" : "H2O",
+    "score" : 1.4898142747795493,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.03315168460101248,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.032620375733747015,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.4776564237534635,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 13,
+    "target" : 20,
+    "molecularFormula" : "H2O",
+    "score" : 1.4987895905137691,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.03314858077779359,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.023641956176308345,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.4776564237534635,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 14,
+    "target" : 21,
+    "molecularFormula" : "C2H2",
+    "score" : 0.9491437406926482,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.7807522317129258,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.048250250319921015,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.20501521714082305,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 8,
+    "target" : 22,
+    "molecularFormula" : "CH2O2",
+    "score" : 0.18451989238845434,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 1.0842016507178345,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.07847699633086237,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.7274707884995117,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 16,
+    "target" : 23,
+    "molecularFormula" : "CH3",
+    "score" : 0.9364936475212854,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : -0.4948526348117026,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.02185438513120753,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.5469346409632014,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 16,
+    "target" : 24,
+    "molecularFormula" : "H3N",
+    "score" : 0.28216516405410125,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : -0.11918387844737488,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.027808281854850698,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4175307821975065,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 17,
+    "target" : 25,
+    "molecularFormula" : "CO",
+    "score" : 1.3030490082673887,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780683279599817,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.06531656699721125,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 11,
+    "target" : 26,
+    "molecularFormula" : "C2O2",
+    "score" : 0.13648556017335278,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.9478565825218093,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.12650772600036536,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.5911293228490853,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 18,
+    "target" : 27,
+    "molecularFormula" : "C2H2",
+    "score" : 0.9233491975509427,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.7807554430103343,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.07404800475903492,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.20501521714082305,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 20,
+    "target" : 28,
+    "molecularFormula" : "C2H2",
+    "score" : 0.9236102190449225,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.7807554111974682,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.07378695145218905,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.20501521714082305,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 18,
+    "target" : 29,
+    "molecularFormula" : "CO",
+    "score" : 1.3036343896003157,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780682716155166,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.06473112931981918,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 19,
+    "target" : 30,
+    "molecularFormula" : "CO",
+    "score" : 1.3038864044514975,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780682473415746,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.06447909019469542,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 22,
+    "target" : 31,
+    "molecularFormula" : "CH3",
+    "score" : 0.9178826244377686,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : -0.4948432607108817,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.04047478231554527,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.5469346409632014,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 20,
+    "target" : 32,
+    "molecularFormula" : "CO",
+    "score" : 1.2965926023499839,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780689458107576,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.07177359076539189,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 22,
+    "target" : 33,
+    "molecularFormula" : "H2O",
+    "score" : 1.469319166400157,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.03315858740583799,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.053122386917964795,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.4776564237534635,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 12,
+    "target" : 34,
+    "molecularFormula" : "C2O2",
+    "score" : 0.12307381955709928,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.9478560976385033,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.13991898173331288,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.5911293228490853,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 13,
+    "target" : 35,
+    "molecularFormula" : "C3H5N",
+    "score" : -1.2290925293583626,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.9646043930212524,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.13894138421447538,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -2.06638208032396,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 22,
+    "target" : 36,
+    "molecularFormula" : "CHN",
+    "score" : 0.14352889431273175,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8327307102174393,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.08438403174810956,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -0.6164443263154182,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 23,
+    "target" : 37,
+    "molecularFormula" : "CO",
+    "score" : 1.2665261423493208,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780717405624046,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.101842845517702,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 18,
+    "target" : 38,
+    "molecularFormula" : "C2H2O",
+    "score" : -0.5070499932105035,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 1.1055061805447215,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.12046602841040319,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : -1.503716687503642,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 24,
+    "target" : 39,
+    "molecularFormula" : "CO",
+    "score" : 1.2786208086935433,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780706321162475,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.08974707072732246,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 25,
+    "target" : 40,
+    "molecularFormula" : "H2O",
+    "score" : 1.4609377628529137,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.03316134039451235,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.0615065434538825,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.4776564237534635,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 25,
+    "target" : 41,
+    "molecularFormula" : "C2H2",
+    "score" : 0.9052827449316201,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.7807576130280873,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.09211662739611062,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.20501521714082305,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 25,
+    "target" : 42,
+    "molecularFormula" : "CO",
+    "score" : 1.2760566682210581,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780708688386403,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.09231144792220025,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 30,
+    "target" : 43,
+    "molecularFormula" : "C2H2",
+    "score" : 0.908277375618413,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.7807572575899684,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.08912164127119868,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.20501521714082305,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 28,
+    "target" : 44,
+    "molecularFormula" : "CO",
+    "score" : 1.2746393714706314,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780709992812863,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.09372887511527309,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 36,
+    "target" : 45,
+    "molecularFormula" : "CH3",
+    "score" : 0.9038279928033347,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : -0.4948363850027073,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.05453628965815344,
+      "Free Radical" : -0.09373397349900595,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.5469346409632014,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 34,
+    "target" : 46,
+    "molecularFormula" : "H2O",
+    "score" : 1.4662369445053864,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.03315960435668597,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.05620562576358333,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.4776564237534635,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 31,
+    "target" : 47,
+    "molecularFormula" : "CO",
+    "score" : 1.2787760549269105,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.8780706177535604,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.08959181013126813,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.4786707051457979,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 33,
+    "target" : 48,
+    "molecularFormula" : "C2H2",
+    "score" : 0.9218830689342222,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.7807556214501181,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.07551431181553923,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 0.20501521714082305,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  }, {
+    "source" : 36,
+    "target" : 49,
+    "molecularFormula" : "H2O",
+    "score" : 1.4757173674791049,
+    "scores" : {
+      "StrangeElementLossScorer" : 0.0,
+      "FattyAcidChainScore" : 0.0,
+      "LossSizeScorer" : 0.033156459099425994,
+      "Loss RDBE" : 0.0,
+      "Mass Deviation" : -0.046722057532604916,
+      "Free Radical" : 0.011626542158820332,
+      "PureCarbonNitrogenLossScorer" : 0.0,
+      "CommonLossEdgeScorer" : 1.4776564237534635,
+      "MS2-Isotopes" : 0.0,
+      "PhosphorScorer" : 0.0,
+      "AdductSwitchLossScorer" : 0.0,
+      "MultimereLossScorer" : 0.0
+    }
+  } ]
+}

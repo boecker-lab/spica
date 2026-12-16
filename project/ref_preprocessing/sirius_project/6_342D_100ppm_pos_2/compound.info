@@ -1,0 +1,9 @@
+index	6
+name	342D_100ppm_pos_2
+ionMass	343.1116458441323
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	23.725:7.025,57.015
+confidenceScore	0.02113349295840276
+featureId	2
+rankingScoreType	sirius.scores.SiriusScore

@@ -1,0 +1,9 @@
+index	21
+name	194A_150ppm_pos_1
+ionMass	195.02118419795593
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	87.246:0.198,191.726
+confidenceScore	0.07969876589263482
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

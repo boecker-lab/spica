@@ -1,0 +1,9 @@
+index	28
+name	302-F_50ppm_pos_1
+ionMass	303.1068459996576
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{[M - H2O + H]+,[M + H]+,[M + C2H3N + H]+}
+rt	65.694:0.262,90.675
+confidenceScore	0.17071374481844587
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

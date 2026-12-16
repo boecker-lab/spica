@@ -1,0 +1,22 @@
+# Exact package versions used for all results in the paper "Deconvolution of
+# Direct Infusion Chimeric Tandem Mass Spectra by Clustering Intensity Profiles".
+# Python 3.10.12 (Ubuntu 22.04). Install with: pip install -r requirements.txt
+
+# Clustering and numerics
+numpy==1.23.5
+scipy==1.8.0
+scikit-learn==1.6.1
+tslearn==0.6.3     # KernelKMeans; versions after 0.10.0 set labels_ to None for failed fits (tslearn #788/#790)
+numba==0.57.1      # required by tslearn
+kmedoids==0.5.1
+
+# Reading mzML files
+pyteomics==4.6.2
+lxml==4.9.3        # needed by pyteomics.mzml
+
+# Tables and plots
+pandas==2.1.1
+matplotlib==3.8.0
+
+# Tutorial (project/tutorial.ipynb)
+jupyterlab==4.0.1

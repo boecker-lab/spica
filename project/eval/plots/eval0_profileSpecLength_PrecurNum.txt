@@ -1,0 +1,2 @@
+The length range of processed chimeric spectra (0.3%): [12, 311]
+The length range of chimeric spectra used in clustering (0.8%): [6, 177]

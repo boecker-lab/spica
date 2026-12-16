@@ -1,0 +1,4 @@
+method	avg. time/mixture
+kmedoids	0.141
+kmeans_sw_wDist	0.303
+kernel_kmeans_laplacian	2.056

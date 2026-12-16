@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "SPICA: deconvolution of chimeric DI-MS/MS spectra"
+abstract: >-
+  SPICA (Spectral Profile Intensity Clustering-based Assignment) reconstructs the
+  MS/MS spectra of the compounds in a chimeric direct-infusion MS/MS (DI-MS/MS)
+  spectrum by clustering the intensity profiles of the peaks across the shifting
+  isolation windows with weighted k-means.  This repository contains SPICA, the
+  methods it was compared with, and all scripts to reproduce the results of the paper.
+authors:
+  - given-names: Wei
+    family-names: Tang
+  - given-names: Arina
+    family-names: Ivanova
+  - given-names: Kai
+    family-names: Dührkop
+  - given-names: Fleming
+    family-names: Kretschmer
+  - given-names: Carsten
+    family-names: Simon
+  - given-names: Gerd
+    family-names: Gleixner
+  - given-names: Sebastian
+    family-names: Böcker
+license: AGPL-3.0-only
+keywords:
+  - mass spectrometry
+  - tandem mass spectrometry
+  - direct infusion
+  - chimeric spectra
+  - deconvolution
+  - clustering
+# To add when known:
+# repository-code: "https://github.com/<account>/spica"
+# For each author (optional): orcid: "https://orcid.org/0000-0000-0000-0000" and affiliation: "..."
+# After publication: preferred-citation with type: article, journal, year and doi

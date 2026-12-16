@@ -1,0 +1,9 @@
+index	14
+name	280E_50ppm_pos_1
+ionMass	281.0956328625633
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	81.301:32.574,113.513
+confidenceScore	0.11584599882484
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

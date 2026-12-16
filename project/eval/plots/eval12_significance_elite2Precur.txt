@@ -1,0 +1,6 @@
+row > column	correlation_elite2Precur	linearRegression_elite2Precur	lassoRegression_elite2Precur_0_7	kernel_kmeans_laplacian_elite2Precur	kmeans_sw_wDist_elite2Precur
+correlation_elite2Precur	–	0.072	1.000	0.037	0.187
+linearRegression_elite2Precur	0.928	–	1.000	0.085	0.293
+lassoRegression_elite2Precur_0_7	<0.001	<0.001	–	0.009	0.056
+kernel_kmeans_laplacian_elite2Precur	0.963	0.915	0.991	–	0.959
+kmeans_sw_wDist_elite2Precur	0.813	0.707	0.944	0.041	–

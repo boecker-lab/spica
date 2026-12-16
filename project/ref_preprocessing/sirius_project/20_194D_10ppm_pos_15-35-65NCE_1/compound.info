@@ -1,0 +1,9 @@
+index	20
+name	194D_10ppm_pos_15-35-65NCE_1
+ionMass	195.0651547576545
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	147.116:0.198,163.636
+confidenceScore	0.13473052486894455
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

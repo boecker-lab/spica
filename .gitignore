@@ -1,0 +1,7 @@
+# Python and Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
+# Output of the tutorial
+project/tutorial_output/
+# Mass spectra downloaded from MetaboLights (see README.md)
+Data/MTBLS13066/

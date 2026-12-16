@@ -1,0 +1,9 @@
+index	23
+name	194-H_10ppm_pos_1
+ionMass	195.11287826972037
+ionType	[M + ?]+
+detectedAdducts	LCMS_ALIGN:{}
+rt	202.775:7.161,227.01
+confidenceScore	0.14605344639470086
+featureId	1
+rankingScoreType	sirius.scores.SiriusScore

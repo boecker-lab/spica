@@ -1,0 +1,21 @@
+ID	compound_name	SMILES
+318A	1,4-diamino-9,10-dioxo-9,10-dihydro-2-anthracenesulfonic acid	C1=CC=C2C(=C1)C(=O)C3=C(C2=O)C(=C(C=C3N)S(=O)(=O)O)N
+318B	Myricetin	C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O
+318C	1,3-dioxo-2-(quinolin-8-yl)-2,3-dihydro-1H-isoindole-5-carboxylic acid	C1=CC2=C(C(=C1)N3C(=O)C4=C(C3=O)C=C(C=C4)C(=O)O)N=CC=C2
+318D	2-(6-(2,5-Dimethoxyphenyl)imidazo[2,1-b]thiazol-3-yl)acetic acid	COC1=CC(=C(C=C1)OC)C2=CN3C(=CSC3=N2)CC(=O)O
+318F	1-(6-methoxy-3-methyl-1-benzofuran-2-carbonyl)piperazine-2-carboxylic acid	CC1=C(OC2=C1C=CC(=C2)OC)C(=O)N3CCNCC3C(=O)O
+342A	N'-[(Z)-(2,3-dihydroxyphenyl)methylidene]naphthalene-2-sulfonohydrazide	C1=CC=C2C=C(C=CC2=C1)S(=O)(=O)NN=CC3=C(C(=CC=C3)O)O
+342B	{[3-(4-Methoxyphenoxy)-4-oxo-4H-chromen-7-yl]oxy}acetic acid	COC1=CC=C(C=C1)OC2=COC3=C(C2=O)C=CC(=C3)OCC(=O)O
+342F	(4-(2-((3-methylphenoxy)acetyl)carbohydrazonoyl)phenoxy)acetic acid	CC1=CC(=CC=C1)OCC(=O)NN=CC2=CC=C(C=C2)OCC(=O)O
+280A	4-amino-n-(4-hydroxy-6-methyl-pyrimidin-2-yl)-benzenesulfonamide	CC1=CC(=O)NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N
+280D	(1-oxo-4-phenyl-2(1h)-phthalazinyl)acetic acid	C1=CC=C(C=C1)C2=NN(C(=O)C3=CC=CC=C32)CC(=O)O
+280E	[2-(Methylthio)phenyl](3-oxopiperazin-1-yl)acetic acid	CSC1=CC=CC=C1C(C(=O)O)N2CCNC(=O)C2
+194A	3-Aminothieno[2,3-b]pyridine-2-carboxylic acid	C1=CC2=C(N=C1)SC(=C2N)C(=O)O
+194B	1,3,6,8-tetrahydroxy-2,7-naphthyridine	C1=C2C=C(NC(=O)C2=C(NC1=O)O)O
+194F	Caffeine	CN1C=NC2=C1C(=O)N(C(=O)N2C)C
+194H	1-(2-Hydroxypropyl)-3-phenylurea	CC(CNC(=O)NC1=CC=CC=C1)O
+302B	Quercetin	C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O
+302D	Hesperetin	COC1=C(C=C(C=C1)C2CC(=O)C3=C(C=C(C=C3O2)O)O)O
+302E	6-methoxy-alpha-(2-methoxy-5-nitrophenylimino)-o-cresol	COC1=C(C=C(C=C1)[N+](=O)[O-])N=CC2=C(C(=CC=C2)OC)O
+302G	2-[(4-methyl-6-oxo-7,8,9,10-tetrahydro-6H-benzo[c]chromen-3-yl)oxy]propanoic acid	CC1=C(C=CC2=C1OC(=O)C3=C2CCCC3)OC(C)C(=O)O
+302H	2,5-dimethyl-furan-3-carboxylic acid (3-ethoxy-4-hydroxy-benzylidene)-hydrazide	CCOC1=C(C=CC(=C1)C=NNC(=O)C2=C(OC(=C2)C)C)O
